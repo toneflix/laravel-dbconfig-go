@@ -3,7 +3,7 @@ module github.com/toneflix/laravel-dbconfig-go
 go 1.27
 
 require (
-	github.com/toneflix/laravel-fileable-go v0.0.0-20261203234333-2ecf0b84d793
+	github.com/toneflix/laravel-fileable-go v1.0.1
 	go.laravel.com v0.1.2
 )
 
