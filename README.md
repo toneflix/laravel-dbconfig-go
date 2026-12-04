@@ -5,7 +5,7 @@ A [Laravel Go](https://laravel.com/go) package that configures your application 
 ## Requirements
 
 - Go 1.27 or newer
-- `go.laravel.com` v0.1 with a database driver
+- `go.laravel.com` v0.2 with a database driver
 - [`laravel-fileable-go`](https://github.com/toneflix/laravel-fileable-go), which stores file options
 
 ## Installation
