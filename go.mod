@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/toneflix/laravel-fileable-go v1.0.1
-	go.laravel.com v0.1.2
+	go.laravel.com v0.2.0
 )
 
 require (
